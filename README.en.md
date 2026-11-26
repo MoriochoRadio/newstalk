@@ -38,7 +38,7 @@ Hankyung.com IT Education Center · K-Digital Training finance team project  |  
 > | **Real-time quotes (extension)** | Korea Investment & Securities (KIS) Open API: current price, minute/daily candles, WebSocket trades re-broadcast over SSE, articles on big-move days (F-17), batched multi-stock quotes (home screen 1.6–2.1 s → about 0.27 s) |
 > | **AI matching (after mentor feedback)** | Built the gold-set and sealed-test evaluation, and restructured matching so that "the LLM only reads; code links and verifies" — **core-link precision 82.5% → 95.9%** on the sealed test. Disclosure summaries and evidence sentences, same-story grouping, collector health checks and circuit breaker, daily LLM cost cap |
 > | **Frontend** | The final UI (`frontend/src/ours/`: home, news, disclosures, stock, market map, watchlist, account, guide) and the "At a glance" pro mode |
-> | **Ops & collaboration** | One-command Docker Compose run, GitHub Actions CI (automated tests on every PR), login-attempt limit and API rate limit, Git guide, API docs and decision log (`docs/decisions.md`) |
+> | **Ops & collaboration** | One-command Docker Compose run, GitHub Actions CI (automated tests on every PR), Git guide, API docs and decision log (`docs/decisions.md`) |
 > | **Deliverables** | Requirements spec and traceability matrix, function spec, WBS, table spec and ERD, query tests, API spec, system architecture, integration tests (42/42), issue/risk log, final report and presentation |
 >
 > The AI pipeline stages 1–8 and the summary AI server (Seunghyun Ji), stock aliases/themes and frontend API wiring (Hohyeon Lim), and dashboard UI V1–V7 (Seojun Park, `frontend/src/pages/`) were built by teammates. The rest of this README follows the team presentation.
