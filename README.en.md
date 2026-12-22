@@ -85,7 +85,7 @@ flowchart LR
 
 - **DB design** — Added the evidence-sentence and relevance columns to the article–stock link table proposed by the AI part. A wrong stock link can mislead an investment decision, so ambiguous aliases are used for search only.
 - **Screen APIs · login** — Chose MyBatis over JPA because much of the SQL counts and ranks articles, and JWT over sessions because the screens (React) and the server are separate.
-- **Team rules** — Set from the start: the DB runs through Docker Compose, tables change through Flyway, and a PR merges only after it passes the GitHub Actions tests.
+- **Team rules** — Set from the start: the DB runs through Docker Compose, tables change through Flyway, and a PR is merged after checking its GitHub Actions test results.
 
 <img src="docs/readme/db_link_en.png" width="100%" alt="Main columns of the article-stock link table. Article, stock, sentiment and link reason are as proposed by the AI part; relevance and the source sentence used as evidence are the two columns I added. The evidence column appears as the source sentence on the stock card of the article detail screen">
 

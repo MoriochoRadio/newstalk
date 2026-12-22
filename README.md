@@ -85,7 +85,7 @@ flowchart LR
 
 - **DB 설계** — AI 파트가 제안한 기사-종목 연결 테이블에 근거 문장 · 관련도 칸을 더했습니다. 엉뚱한 종목 연결은 투자 판단을 흐리기 때문에, 헷갈리는 별칭은 검색에만 쓰게 했습니다.
 - **화면용 API · 로그인** — 기사를 세고 순위를 매기는 SQL이 많아 JPA 대신 MyBatis를 골랐고, 화면(React)과 서버가 나뉜 구조라 세션 대신 JWT를 썼습니다.
-- **팀 규칙** — DB는 Docker Compose로 띄우고, 테이블 변경은 Flyway로 하고, PR은 GitHub Actions 테스트를 통과해야 합치도록 처음부터 정했습니다.
+- **팀 규칙** — DB는 Docker Compose로 띄우고, 테이블 변경은 Flyway로 하고, PR은 GitHub Actions 테스트 결과를 보고 합치도록 처음부터 정했습니다.
 
 <img src="docs/readme/db_link.png" width="100%" alt="기사-종목 연결 테이블 article_stock의 주요 칸. 기사, 종목, 좋은 소식과 나쁜 소식, 연결 이유 네 칸은 AI 파트가 제안한 그대로이고, 관련도와 근거가 된 원문 문장 두 칸은 내가 더했다. 근거 문장 칸은 기사 상세 화면의 종목 카드에 원문 문장으로 나온다">
 
